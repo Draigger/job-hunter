@@ -1,0 +1,26 @@
+# Secrets
+.env
+.gemini/
+
+# Generated reports (a sample lives in examples/)
+job-results/
+~$*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,63 @@
+# Default candidate profile and search configuration.
+# Copy this file, edit it, and pass it with `jobhunter search --profile my_profile.yaml`.
+
+candidate:
+  education: "B.Tech / B.E. Computer Science"
+  experience_years: 2
+  locations: ["India", "Remote"]
+
+categories:
+  fullstack:
+    name: Full Stack
+    queries:
+      - Full Stack Developer India remote 2 years
+      - React Node.js developer India remote
+    fallback_queries:
+      - Full Stack Developer freelance India
+      - Next.js Node.js developer India
+    skills: [HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, Python,
+             REST, SQL, PostgreSQL, MySQL, MongoDB, Git, Docker, CI/CD, MERN]
+
+  genai:
+    name: Generative AI
+    queries:
+      - Generative AI Developer India remote
+      - LLM Developer RAG India
+    fallback_queries:
+      - GenAI Developer freelance India
+      - Python LLM developer India
+    skills: [LLM, OpenAI, Anthropic, Gemini, prompt engineering, RAG, embeddings,
+             vector database, LangChain, LangGraph, Python, Generative AI, GenAI]
+
+  agentic:
+    name: Agentic AI
+    queries:
+      - AI Agent Developer India remote
+      - LangGraph LangChain developer India
+    fallback_queries:
+      - Agentic AI Developer freelance
+      - AI automation agent developer India
+    skills: [AI agents, agentic, LangChain, LangGraph, CrewAI, tool calling, function calling,
+             MCP, RAG, vector database, multi-agent, workflow automation, Python, LLM]
+
+  magento:
+    name: Magento
+    queries:
+      - Magento 2 Developer India remote
+      - Adobe Commerce developer India
+    fallback_queries:
+      - Magento Developer freelance India
+      - Magento 2 PHP developer India
+    skills: [Magento, Magento 2, Adobe Commerce, PHP, MySQL, REST, GraphQL, extensions,
+             themes, e-commerce, WooCommerce]
+
+  wordpress:
+    name: WordPress
+    queries:
+      - WordPress Developer India remote
+      - WordPress PHP WooCommerce developer India
+    fallback_queries:
+      - WordPress Developer freelance India
+      - WooCommerce developer India remote
+    skills: [WordPress, PHP, JavaScript, HTML, CSS, MySQL, custom themes, plugins,
+             WooCommerce, Elementor, REST]
